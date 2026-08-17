@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CampusHub - Help Desk</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+    <nav>
+
+        <div class="logo">
+            🎓 CampusHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="notices.html">Notices</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="courses.html">Courses</a>
+
+            <a href="achievements.html">Achievements</a>
+
+            <button onclick="toggleDarkMode()" class="dark-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            WE ARE HERE TO HELP
+        </span>
+
+        <h1>📞 Campus Help Desk</h1>
+
+        <p>
+            Find the right department and get help
+            with your campus-related questions.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <span>CONTACT US</span>
+
+        <h2>Department Contacts</h2>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <div class="service-card">
+
+            <span>🎓</span>
+
+            <h3>Academic Office</h3>
+
+            <p>
+                For course registration, academic
+                records and semester information.
+            </p>
+
+            <p>
+                📞 +91 98765 10001
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>📝</span>
+
+            <h3>Examination Cell</h3>
+
+            <p>
+                For examination schedules,
+                hall tickets and results.
+            </p>
+
+            <p>
+                📞 +91 98765 10002
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>📚</span>
+
+            <h3>Library</h3>
+
+            <p>
+                For books, library membership
+                and digital resources.
+            </p>
+
+            <p>
+                📞 +91 98765 10003
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>💼</span>
+
+            <h3>Placement Cell</h3>
+
+            <p>
+                For internships, placements and
+                career guidance.
+            </p>
+
+            <p>
+                📞 +91 98765 10004
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🏠</span>
+
+            <h3>Hostel Office</h3>
+
+            <p>
+                For accommodation and hostel
+                related information.
+            </p>
+
+            <p>
+                📞 +91 98765 10005
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🚌</span>
+
+            <h3>Transport Office</h3>
+
+            <p>
+                For bus routes, timings and
+                transportation information.
+            </p>
+
+            <p>
+                📞 +91 98765 10006
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section light-section">
+
+
+    <div class="section-title">
+
+        <span>FREQUENTLY ASKED QUESTIONS</span>
+
+        <h2>How Can We Help?</h2>
+
+    </div>
+
+
+    <div class="notice-grid">
+
+
+        <div class="notice-card">
+
+            <h3>📚 Where can I find my courses?</h3>
+
+            <p>
+                Visit the Courses section from the
+                CampusHub home page to view available
+                courses and faculty information.
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📅 Where is the exam timetable?</h3>
+
+            <p>
+                The latest examination information
+                is available in the Academic Calendar
+                and Notices sections.
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📢 How do I check announcements?</h3>
+
+            <p>
+                Visit the Notices page to view the
+                latest academic and general announcements.
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>🏆 Where can I see achievements?</h3>
+
+            <p>
+                Visit the Achievements page to see
+                student and college accomplishments.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <span>GENERAL SUPPORT</span>
+
+        <h2>Get In Touch</h2>
+
+    </div>
+
+
+    <div class="notice-grid">
+
+
+        <div class="notice-card">
+
+            <h3>📧 Email</h3>
+
+            <p>
+                support@campushub.edu
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📞 Phone</h3>
+
+            <p>
+                +91 98765 43210
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📍 Campus Office</h3>
+
+            <p>
+                Main Administrative Building,
+                CampusHub College.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    <div class="footer-logo">
+        🎓 CampusHub
+    </div>
+
+    <p>
+        © 2026 CampusHub | College Information Portal
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

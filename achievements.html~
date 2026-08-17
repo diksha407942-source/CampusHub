@@ -1,0 +1,563 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CampusHub - Achievements</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="hero">
+
+    <nav>
+
+        <div class="logo">
+            🎓 CampusHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="notices.html">Notices</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="courses.html">Courses</a>
+
+            <a href="achievements.html">Achievements</a>
+
+            <button
+                onclick="toggleDarkMode()"
+                class="dark-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            CELEBRATING EXCELLENCE
+        </span>
+
+        <h1>
+            🏆 Student Achievements
+        </h1>
+
+        <p>
+            Celebrating the talent, dedication and success
+            of our students and college community.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<!-- ACHIEVEMENT STATISTICS -->
+
+<section class="stats">
+
+    <div class="stat-card">
+
+        <span>🏆</span>
+
+        <h2>12</h2>
+
+        <p>Total Achievements</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>🥇</span>
+
+        <h2>6</h2>
+
+        <p>Gold Awards</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>🥈</span>
+
+        <h2>4</h2>
+
+        <p>Silver Awards</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>🥉</span>
+
+        <h2>2</h2>
+
+        <p>Bronze Awards</p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ACHIEVEMENTS -->
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <span>OUR SUCCESS</span>
+
+        <h2>Latest Achievements</h2>
+
+    </div>
+
+
+
+    <div class="notice-grid">
+
+
+        <!-- ACHIEVEMENT 1 -->
+
+        <div class="notice-card">
+
+            <span class="badge important">
+                🥇 GOLD
+            </span>
+
+            <h3>
+                💻 Coding Championship
+            </h3>
+
+            <p>
+                Our Computer Science students secured
+                first place in the Inter-College Coding
+                Championship.
+            </p>
+
+            <small>
+                👨‍🎓 Team: Computer Science Department
+            </small>
+
+            <small>
+                📅 August 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 2 -->
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                🥇 FIRST PLACE
+            </span>
+
+            <h3>
+                🤖 Robotics Competition
+            </h3>
+
+            <p>
+                Students won the first prize for designing
+                an innovative autonomous robot.
+            </p>
+
+            <small>
+                👨‍🎓 Robotics Club
+            </small>
+
+            <small>
+                📍 National Technical Fest
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 3 -->
+
+        <div class="notice-card">
+
+            <span class="badge general">
+                🥈 SILVER
+            </span>
+
+            <h3>
+                🏏 Inter-College Cricket
+            </h3>
+
+            <p>
+                The college cricket team finished as
+                runners-up in the regional tournament.
+            </p>
+
+            <small>
+                🏆 Regional University Tournament
+            </small>
+
+            <small>
+                📅 July 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 4 -->
+
+        <div class="notice-card">
+
+            <span class="badge important">
+                🥇 GOLD
+            </span>
+
+            <h3>
+                🧬 Research Excellence Award
+            </h3>
+
+            <p>
+                A student research team received the
+                Best Research Project Award for their
+                bioinformatics project.
+            </p>
+
+            <small>
+                🔬 Bioinformatics Department
+            </small>
+
+            <small>
+                📅 July 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 5 -->
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                🥇 WINNER
+            </span>
+
+            <h3>
+                🎭 Cultural Festival
+            </h3>
+
+            <p>
+                Our students won multiple awards in
+                singing, dance and drama competitions.
+            </p>
+
+            <small>
+                🎤 Cultural Committee
+            </small>
+
+            <small>
+                📅 June 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 6 -->
+
+        <div class="notice-card">
+
+            <span class="badge general">
+                🥉 THIRD PLACE
+            </span>
+
+            <h3>
+                🌱 Green Campus Challenge
+            </h3>
+
+            <p>
+                CampusHub students secured third place
+                in the regional environmental awareness
+                competition.
+            </p>
+
+            <small>
+                🌍 Environmental Club
+            </small>
+
+            <small>
+                📅 June 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 7 -->
+
+        <div class="notice-card">
+
+            <span class="badge important">
+                🥇 GOLD
+            </span>
+
+            <h3>
+                📊 Data Science Hackathon
+            </h3>
+
+            <p>
+                Students developed an innovative data
+                analytics solution and won the
+                university hackathon.
+            </p>
+
+            <small>
+                💻 Data Science Club
+            </small>
+
+            <small>
+                📅 May 2026
+            </small>
+
+        </div>
+
+
+
+        <!-- ACHIEVEMENT 8 -->
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                ⭐ EXCELLENCE
+            </span>
+
+            <h3>
+                📚 Academic Excellence
+            </h3>
+
+            <p>
+                Several students achieved outstanding
+                academic results during the previous
+                semester.
+            </p>
+
+            <small>
+                🎓 Academic Department
+            </small>
+
+            <small>
+                📅 May 2026
+            </small>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- STUDENT SPOTLIGHT -->
+
+<section class="section light-section">
+
+    <div class="section-title">
+
+        <span>STUDENT SPOTLIGHT</span>
+
+        <h2>Students Who Inspire Us</h2>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <div class="service-card">
+
+            <span>👨‍💻</span>
+
+            <h3>
+                Coding Champion
+            </h3>
+
+            <p>
+                Outstanding performance in competitive
+                programming and software development.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🔬</span>
+
+            <h3>
+                Young Researcher
+            </h3>
+
+            <p>
+                Recognized for innovative research and
+                contribution to academic projects.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🏅</span>
+
+            <h3>
+                Sports Star
+            </h3>
+
+            <p>
+                Represented the college in regional
+                and university-level sports events.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🎨</span>
+
+            <h3>
+                Creative Performer
+            </h3>
+
+            <p>
+                Recognized for excellence in cultural
+                activities and creative performances.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ACHIEVEMENT CATEGORIES -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>EXPLORE</span>
+
+        <h2>Achievement Categories</h2>
+
+    </div>
+
+
+    <div class="quick-grid">
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                📚
+            </div>
+
+            <h3>
+                Academic
+            </h3>
+
+            <p>
+                Scholarships, academic awards,
+                research and examination excellence.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                🏆
+            </div>
+
+            <h3>
+                Sports
+            </h3>
+
+            <p>
+                Cricket, football, athletics and
+                other sports achievements.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                💻
+            </div>
+
+            <h3>
+                Technology
+            </h3>
+
+            <p>
+                Coding competitions, hackathons,
+                robotics and technical projects.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                🎭
+            </div>
+
+            <h3>
+                Cultural
+            </h3>
+
+            <p>
+                Music, dance, drama, art and
+                other cultural achievements.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+

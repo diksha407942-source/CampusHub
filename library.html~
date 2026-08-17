@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CampusHub - Digital Library</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+    <nav>
+
+        <div class="logo">
+            🎓 CampusHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="notices.html">Notices</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="courses.html">Courses</a>
+
+            <a href="achievements.html">Achievements</a>
+
+            <button onclick="toggleDarkMode()" class="dark-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            LEARN • DISCOVER • GROW
+        </span>
+
+        <h1>📖 Digital Library</h1>
+
+        <p>
+            Explore books, journals, digital resources
+            and library services.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<section class="stats">
+
+
+    <div class="stat-card">
+
+        <span>📚</span>
+
+        <h2>25K+</h2>
+
+        <p>Books</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>📰</span>
+
+        <h2>500+</h2>
+
+        <p>Journals</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>💻</span>
+
+        <h2>2K+</h2>
+
+        <p>Digital Resources</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <span>👥</span>
+
+        <h2>800+</h2>
+
+        <p>Daily Users</p>
+
+    </div>
+
+
+</section>
+
+
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <span>LIBRARY SERVICES</span>
+
+        <h2>What We Offer</h2>
+
+    </div>
+
+
+    <div class="quick-grid">
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                📚
+            </div>
+
+            <h3>Book Collection</h3>
+
+            <p>
+                Access textbooks, reference books,
+                novels and academic materials.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                💻
+            </div>
+
+            <h3>Digital Resources</h3>
+
+            <p>
+                Access online journals, research
+                papers and educational resources.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                🔎
+            </div>
+
+            <h3>Book Search</h3>
+
+            <p>
+                Search for books and resources
+                available in the college library.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="quick-icon">
+                🪪
+            </div>
+
+            <h3>Library Membership</h3>
+
+            <p>
+                Students can use their college ID
+                as their library membership card.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section light-section">
+
+
+    <div class="section-title">
+
+        <span>LIBRARY INFORMATION</span>
+
+        <h2>Library Timings</h2>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <div class="service-card">
+
+            <span>🕘</span>
+
+            <h3>Monday - Friday</h3>
+
+            <p>
+                8:00 AM - 6:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>📅</span>
+
+            <h3>Saturday</h3>
+
+            <p>
+                9:00 AM - 2:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🚫</span>
+
+            <h3>Sunday</h3>
+
+            <p>
+                Closed
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>📞</span>
+
+            <h3>Library Help</h3>
+
+            <p>
+                library@campushub.edu
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <span>LIBRARY RULES</span>
+
+        <h2>Important Guidelines</h2>
+
+    </div>
+
+
+    <div class="notice-grid">
+
+
+        <div class="notice-card">
+
+            <h3>🤫 Maintain Silence</h3>
+
+            <p>
+                Students should maintain silence
+                inside the reading area.
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📚 Return Books</h3>
+
+            <p>
+                Borrowed books must be returned
+                before the due date.
+            </p>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <h3>📱 Mobile Phones</h3>
+
+            <p>
+                Keep mobile phones on silent mode
+                inside the library.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    <div class="footer-logo">
+        🎓 CampusHub
+    </div>
+
+    <p>
+        © 2026 CampusHub | College Information Portal
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

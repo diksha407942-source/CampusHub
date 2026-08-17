@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CampusHub - Notices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📢 College Notices</h1>
+    <p>Latest updates and announcements</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="notices.html">Notices</a>
+    <a href="events.html">Events</a>
+    <a href="courses.html">Courses</a>
+</nav>
+
+
+<div class="container">
+
+
+    <!-- SEMESTER EXAMINATION -->
+
+    <div class="info">
+
+        <h3>📝 Semester Examination</h3>
+
+        <p>
+            The semester examination timetable has been released.
+            Students are requested to check the examination schedule
+            and prepare accordingly
+        </p>
+
+        <p>
+            <strong>Examination Period:</strong>
+            27 July - 31 July 2026
+        </p>
+
+        <p>
+            <strong>Reporting Time:</strong>
+            10:15 AM
+        </p>
+
+        <p>
+            <strong>Examination Time:</strong>
+            10:30 AM - 1:30 PM
+        </p>
+
+        <button onclick="toggleDetails('examDetails')">
+            View Details
+        </button>
+
+
+        <div id="examDetails" class="extra-details">
+
+            <h4>📅 Examination Timetable</h4>
+
+            <table>
+
+                <tr>
+                    <th>Date</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                </tr>
+
+                <tr>
+                    <td>27 July</td>
+                    <td>Java Programming</td>
+                    <td>10:30 AM - 1:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>28 July</td>
+                    <td>Structural Bioinformatics</td>
+                    <td>10:30 AM - 1:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>29 July</td>
+                    <td>Systems Biology</td>
+                    <td>10:30 AM - 1:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>30 July</td>
+                    <td>Medicinal Chemistry</td>
+                    <td>10:30 AM - 1:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>31 July</td>
+                    <td>Vaccinomics</td>
+                    <td>10:30 AM - 1:30 PM</td>
+                </tr>
+
+            </table>
+
+
+            <h4>📌 Important Instructions</h4>
+
+            <ul>
+                <li>Bring your college ID card.</li>
+                <li>Bring your examination hall ticket.</li>
+                <li>Report 15 minutes before the examination.</li>
+                <li>Mobile phones are not allowed inside the examination hall.</li>
+                <li>Bring your required stationery items.</li>
+                <li>Follow all instructions given by the examination staff.</li>
+            </ul>
+
+
+            <h4>🎫 Hall Ticket</h4>
+
+            <p>
+                Students can collect their examination hall tickets
+                from the college office before the examination.
+            </p>
+
+
+            <h4>📍 Examination Venue</h4>
+
+            <p>
+                Main Examination Block, College Campus
+            </p>
+
+
+            <h4>📞 Contact</h4>
+
+            <p>
+                Examination Office:
+                <strong>+91 98765 43210</strong>
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- ASSIGNMENT -->
+
+    <div class="info">
+
+        <h3>📚 Assignment Submission</h3>
+
+        <p>
+            Students must submit their pending assignments
+            before the given deadline.
+        </p>
+
+        <p>
+            <strong>Submission Deadline:</strong>
+            25 August 2026
+        </p>
+
+        <button onclick="toggleDetails('assignmentDetails')">
+            View Details
+        </button>
+
+
+        <div id="assignmentDetails" class="extra-details">
+
+            <h4>📌 Submission Instructions</h4>
+
+            <ul>
+                <li>Assignments must be submitted before the deadline.</li>
+                <li>Write your name and roll number clearly.</li>
+                <li>Submit the assignment to the respective faculty.</li>
+                <li>Late submissions may not be accepted.</li>
+                <li>Keep a copy of your submitted assignment.</li>
+            </ul>
+
+            <h4>📁 Required Format</h4>
+
+            <p>
+                Students should submit assignments in PDF format
+                where electronic submission is required.
+            </p>
+
+            <h4>📞 Contact</h4>
+
+            <p>
+                Contact your respective subject faculty
+                for any questions.
+            </p>
+
+        </div>
+
+        <b>25 August 2026</b>
+
+    </div>
+
+
+
+    <!-- SCHOLARSHIP -->
+
+    <div class="info">
+
+        <h3>🎓 Scholarship Applications</h3>
+
+        <p>
+            Students eligible for scholarships can submit
+            their applications to the administration office.
+        </p>
+
+        <p>
+            <strong>Application Deadline:</strong>
+            28 August 2026
+        </p>
+
+        <button onclick="toggleDetails('scholarshipDetails')">
+            View Details
+        </button>
+
+
+        <div id="scholarshipDetails" class="extra-details">
+
+            <h4>📋 Required Documents</h4>
+
+            <ul>
+                <li>College ID card</li>
+                <li>Previous semester marksheet</li>
+                <li>Income certificate</li>
+                <li>Bank account details</li>
+                <li>Passport-size photograph</li>
+            </ul>
+
+            <h4>🏢 Submission Location</h4>
+
+            <p>
+                Student Administration Office,
+                11th Floor, Main Building.
+            </p>
+
+            <h4>⏰ Office Timing</h4>
+
+            <p>
+                Monday - Friday: 10:00 AM - 4:00 PM
+            </p>
+
+        </div>
+
+        <b>28 August 2026</b>
+
+    </div>
+
+
+
+    <!-- COLLEGE HOLIDAY -->
+
+    <div class="info">
+
+        <h3>🏫 College Holiday</h3>
+
+        <p>
+            The college will remain closed on the declared
+            holiday. Regular classes will resume afterward.
+        </p>
+
+        <p>
+            <strong>Holiday Date:</strong>
+            29 August 2026
+        </p>
+
+        <button onclick="toggleDetails('holidayDetails')">
+            View Details
+        </button>
+
+
+        <div id="holidayDetails" class="extra-details">
+
+            <h4>📅 Holiday Information</h4>
+
+            <p>
+                All academic and administrative activities
+                will remain closed on this date.
+            </p>
+
+            <h4>📖 Classes</h4>
+
+            <p>
+                Regular classes will resume on the next
+                working day according to the timetable.
+            </p>
+
+            <h4>🏢 Administration Office</h4>
+
+            <p>
+                The administration office will also remain closed.
+            </p>
+
+        </div>
+
+        <b>29 August 2026</b>
+
+    </div>
+
+
+
+    <!-- COMPUTER LAB -->
+
+    <div class="info">
+
+        <h3>💻 Computer Lab Maintenance</h3>
+
+        <p>
+            The computer laboratory will remain unavailable
+            due to scheduled maintenance.
+        </p>
+
+        <p>
+            <strong>Maintenance Date:</strong>
+            2 September 2026
+        </p>
+
+        <button onclick="toggleDetails('labDetails')">
+            View Details
+        </button>
+
+
+        <div id="labDetails" class="extra-details">
+
+            <h4>🔧 Maintenance Information</h4>
+
+            <ul>
+                <li>Computer systems will be checked.</li>
+                <li>Network equipment will be serviced.</li>
+                <li>Software updates will be installed.</li>
+                <li>Laboratory equipment will be inspected.</li>
+            </ul>
+
+            <h4>⏰ Maintenance Time</h4>
+
+            <p>
+                9:00 AM - 5:00 PM
+            </p>
+
+            <h4>📚 Alternative Lab</h4>
+
+            <p>
+                Students requiring computer facilities can
+                use Lab 2 after contacting the department.
+            </p>
+
+        </div>
+
+        <b>2 September 2026</b>
+
+    </div>
+
+
+
+    <!-- LIBRARY -->
+
+    <div class="info">
+
+        <h3>📖 Library Timing Update</h3>
+
+        <p>
+            The library will remain open from
+            8:00 AM to 6:00 PM on working days.
+        </p>
+
+        <p>
+            <strong>Effective From:</strong>
+            5 September 2026
+        </p>
+
+        <button onclick="toggleDetails('libraryDetails')">
+            View Details
+        </button>
+
+
+        <div id="libraryDetails" class="extra-details">
+
+            <h4>🕐 Library Timings</h4>
+
+            <table>
+
+                <tr>
+                    <th>Day</th>
+                    <th>Opening</th>
+                    <th>Closing</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+            </table>
+
+
+            <h4>📌 Library Rules</h4>
+
+            <ul>
+                <li>Maintain silence inside the library.</li>
+                <li>Carry your college library card.</li>
+                <li>Return books before the due date.</li>
+                <li>Keep mobile phones on silent mode.</li>
+            </ul>
+
+        </div>
+
+        <b>5 September 2026</b>
+
+    </div>
+
+
+</div>
+
+
+<footer>
+    <p>© 2026 CampusHub | College Information Portal</p>
+</footer>
+
+
+<script>
+
+function toggleDetails(id) {
+
+    var details = document.getElementById(id);
+
+    if (details.style.display === "block") {
+
+        details.style.display = "none";
+
+    } else {
+
+        details.style.display = "block";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

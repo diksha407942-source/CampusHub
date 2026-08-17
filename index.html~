@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusHub - Digital Campus</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+    <nav>
+
+        <div class="logo">
+            🎓 CampusHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="notices.html">Notices</a>
+            <a href="events.html">Events</a>
+            <a href="courses.html">Courses</a>
+            <a href="achievements.html">Achievements</a>
+
+            <button onclick="toggleDarkMode()" class="dark-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            WELCOME TO CAMPUSHUB
+        </span>
+
+        <h1>
+            Your Digital
+            <span>Campus Companion</span>
+        </h1>
+
+        <p>
+            Stay connected with college notices, events,
+            courses, achievements and campus activities.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search CampusHub..."
+                onkeyup="searchCampus()"
+            >
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+    <!-- STATISTICS -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <span>📢</span>
+
+            <h2>6</h2>
+
+            <p>Notices</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>🎉</span>
+
+            <h2>8</h2>
+
+            <p>Events</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>📚</span>
+
+            <h2>6</h2>
+
+            <p>Courses</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span>🏆</span>
+
+            <h2>12</h2>
+
+            <p>Achievements</p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- QUICK ACCESS -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <span>EXPLORE</span>
+
+            <h2>Campus at a Glance</h2>
+
+        </div>
+
+
+        <div class="quick-grid">
+
+
+            <a href="notices.html" class="quick-card">
+
+                <div class="quick-icon">
+                    📢
+                </div>
+
+                <h3>Notices</h3>
+
+                <p>
+                    View important college announcements
+                    and academic updates.
+                </p>
+
+                <b>Explore →</b>
+
+            </a>
+
+
+            <a href="events.html" class="quick-card">
+
+                <div class="quick-icon">
+                    🎉
+                </div>
+
+                <h3>Events</h3>
+
+                <p>
+                    Discover workshops, competitions
+                    and campus activities.
+                </p>
+
+                <b>Explore →</b>
+
+            </a>
+
+
+            <a href="courses.html" class="quick-card">
+
+                <div class="quick-icon">
+                    📚
+                </div>
+
+                <h3>Courses</h3>
+
+                <p>
+                    Explore courses, faculty information
+                    and academic details.
+                </p>
+
+                <b>Explore →</b>
+
+            </a>
+
+
+            <a href="achievements.html" class="quick-card">
+
+                <div class="quick-icon">
+                    🏆
+                </div>
+
+                <h3>Achievements</h3>
+
+                <p>
+                    Celebrate student achievements
+                    and college accomplishments.
+                </p>
+
+                <b>Explore →</b>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- LATEST NOTICES -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <span>IMPORTANT</span>
+
+            <h2>Latest Notices</h2>
+
+        </div>
+
+
+        <div class="notice-grid">
+
+
+            <div class="notice-card">
+
+                <span class="badge important">
+                    IMPORTANT
+                </span>
+
+                <h3>📝 Semester Examination</h3>
+
+                <p>
+                    The semester examination timetable
+                    has been released.
+                </p>
+
+                <small>
+                    📅 20 August 2026
+                </small>
+
+            </div>
+
+
+            <div class="notice-card">
+
+                <span class="badge academic">
+                    ACADEMIC
+                </span>
+
+                <h3>📚 Assignment Submission</h3>
+
+                <p>
+                    Students must submit pending assignments
+                    before the deadline.
+                </p>
+
+                <small>
+                    📅 25 August 2026
+                </small>
+
+            </div>
+
+
+            <div class="notice-card">
+
+                <span class="badge general">
+                    GENERAL
+                </span>
+
+                <h3>🎓 Scholarship Applications</h3>
+
+                <p>
+                    Eligible students can submit their
+                    scholarship applications.
+                </p>
+
+                <small>
+                    📅 28 August 2026
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="center">
+
+            <a href="notices.html" class="main-btn">
+                View All Notices →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- UPCOMING EVENTS -->
+
+    <section class="section light-section">
+
+        <div class="section-title">
+
+            <span>WHAT'S HAPPENING</span>
+
+            <h2>Upcoming Events</h2>
+
+        </div>
+
+
+        <div class="event-grid">
+
+
+            <div class="event-card">
+
+                <div class="date-box">
+
+                    <strong>05</strong>
+
+                    <span>SEP</span>
+
+                </div>
+
+                <div>
+
+                    <h3>💻 Coding Competition</h3>
+
+                    <p>
+                        Showcase your programming
+                        and problem-solving skills.
+                    </p>
+
+                    <small>
+                        📍 Computer Lab
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="event-card">
+
+                <div class="date-box">
+
+                    <strong>10</strong>
+
+                    <span>SEP</span>
+
+                </div>
+
+                <div>
+
+                    <h3>🧬 Bioinformatics Workshop</h3>
+
+                    <p>
+                        Learn computational biology
+                        and bioinformatics.
+                    </p>
+
+                    <small>
+                        📍 Seminar Hall
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="event-card">
+
+                <div class="date-box">
+
+                    <strong>15</strong>
+
+                    <span>SEP</span>
+
+                </div>
+
+                <div>
+
+                    <h3>🎭 Cultural Fest</h3>
+
+                    <p>
+                        Music, dance, drama and
+                        student performances.
+                    </p>
+
+                    <small>
+                        📍 Main Auditorium
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="center">
+
+            <a href="events.html" class="main-btn">
+                Explore Events →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ACADEMIC SERVICES -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <span>CAMPUS SERVICES</span>
+
+            <h2>Everything You Need</h2>
+
+        </div>
+
+
+        <div class="service-grid">
+
+           <a href="calendar.html" class="service-card">
+
+        <span>📅</span>
+
+        <h3>Academic Calendar</h3>
+
+        <p>
+            View important academic dates,
+            examinations and upcoming activities.
+        </p>
+
+    </a>
+            
+            <a href="library.html" class="service-card">
+
+                <span>📖</span>
+
+                <h3>Digital Library</h3>
+
+                <p>
+                    Check library timings, rules
+                    and available resources.
+                </p>
+
+            </a>
+
+
+            <a href="student-services.html" class="service-card">
+
+                <span>👨‍🎓</span>
+
+                <h3>Student Services</h3>
+
+                <p>
+                    Access information about student
+                    support and campus facilities.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <span>📞</span>
+
+                <h3>Help Desk</h3>
+
+                <p>
+                    Get information about college
+                    departments and support.
+                </p>
+
+            </div>
+            
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    <div class="footer-logo">
+        🎓 CampusHub
+    </div>
+
+    <p>
+        Your Digital Campus Companion
+    </p>
+
+    <p>
+        © 2026 CampusHub | College Information Portal
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

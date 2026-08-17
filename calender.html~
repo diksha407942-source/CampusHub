@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusHub - Academic Calendar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+    <nav>
+
+        <div class="logo">
+            🎓 CampusHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="notices.html">Notices</a>
+            <a href="events.html">Events</a>
+            <a href="courses.html">Courses</a>
+            <a href="achievements.html">Achievements</a>
+
+            <button onclick="toggleDarkMode()" class="dark-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero-content">
+
+        <span class="welcome">
+            ACADEMIC INFORMATION
+        </span>
+
+        <h1>📅 Academic Calendar</h1>
+
+        <p>
+            Keep track of examinations, assignments,
+            holidays and important academic dates.
+        </p>
+
+    </div>
+
+</header>
+
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>2026 ACADEMIC YEAR</span>
+
+        <h2>Important Dates</h2>
+
+    </div>
+
+
+    <div class="notice-grid">
+
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                ACADEMIC
+            </span>
+
+            <h3>📚 Semester Begins</h3>
+
+            <p>
+                Beginning of the new academic semester
+                for all undergraduate students.
+            </p>
+
+            <small>📅 1 August 2026</small>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <span class="badge general">
+                ASSIGNMENT
+            </span>
+
+            <h3>📝 Assignment Submission</h3>
+
+            <p>
+                Final date for submission of semester
+                assignments and practical records.
+            </p>
+
+            <small>📅 25 August 2026</small>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <span class="badge important">
+                EXAMINATION
+            </span>
+
+            <h3>📖 Semester Examination</h3>
+
+            <p>
+                End-semester theory examinations
+                will begin for all eligible students.
+            </p>
+
+            <small>📅 20 September 2026</small>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <span class="badge general">
+                HOLIDAY
+            </span>
+
+            <h3>🇮🇳 Public Holiday</h3>
+
+            <p>
+                College will remain closed on the
+                scheduled public holiday.
+            </p>
+
+            <small>📅 2 October 2026</small>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                RESULTS
+            </span>
+
+            <h3>📊 Semester Results</h3>
+
+            <p>
+                Results for the semester examination
+                are expected to be published.
+            </p>
+
+            <small>📅 15 October 2026</small>
+
+        </div>
+
+
+        <div class="notice-card">
+
+            <span class="badge academic">
+                NEW SEMESTER
+            </span>
+
+            <h3>🎓 Next Semester</h3>
+
+            <p>
+                Registration and classes for the
+                next semester will begin.
+            </p>
+
+            <small>📅 1 November 2026</small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section light-section">
+
+    <div class="section-title">
+
+        <span>EXAMINATION SCHEDULE</span>
+
+        <h2>Semester Examination</h2>
+
+    </div>
+
+
+    <div class="service-grid">
+
+        <div class="service-card">
+
+            <span>💻</span>
+
+            <h3>Computer Science</h3>
+
+            <p>
+                Examination Date: 20 September
+            </p>
+
+            <p>
+                ⏰ 10:00 AM - 1:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🧬</span>
+
+            <h3>Bioinformatics</h3>
+
+            <p>
+                Examination Date: 22 September
+            </p>
+
+            <p>
+                ⏰ 10:00 AM - 1:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>📊</span>
+
+            <h3>Data Science</h3>
+
+            <p>
+                Examination Date: 24 September
+            </p>
+
+            <p>
+                ⏰ 10:00 AM - 1:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span>🌐</span>
+
+            <h3>Web Development</h3>
+
+            <p>
+                Examination Date: 26 September
+            </p>
+
+            <p>
+                ⏰ 10:00 AM - 1:00 PM
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-logo">
+        🎓 CampusHub
+    </div>
+
+    <p>
+        © 2026 CampusHub | College Information Portal
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

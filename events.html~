@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CampusHub - Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎉 Campus Events</h1>
+    <p>Discover upcoming activities and events</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="notices.html">Notices</a>
+    <a href="events.html">Events</a>
+    <a href="courses.html">Courses</a>
+</nav>
+
+
+<div class="container">
+
+
+    <!-- CODING COMPETITION -->
+
+    <div class="info">
+
+        <h3>💻 Coding Competition</h3>
+
+        <p>
+            Inter-college programming competition where students
+            can demonstrate their problem-solving and coding skills.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 5 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 10:00 AM - 4:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Computer Lab
+        </p>
+
+        <button onclick="toggleDetails('codingDetails')">
+            View Details
+        </button>
+
+
+        <div id="codingDetails" class="event-details">
+
+            <h4>🏆 About the Event</h4>
+
+            <p>
+                The Coding Competition is designed to encourage
+                students to improve their programming, logical
+                thinking and problem-solving abilities.
+            </p>
+
+            <h4>👨‍🎓 Eligibility</h4>
+
+            <p>
+                Open to all undergraduate students.
+            </p>
+
+            <h4>📋 Competition Format</h4>
+
+            <ul>
+                <li>Individual participation.</li>
+                <li>Programming problems will be provided.</li>
+                <li>Participants will have 3 hours to solve the problems.</li>
+                <li>Solutions will be evaluated automatically.</li>
+            </ul>
+
+            <h4>📌 Rules</h4>
+
+            <ul>
+                <li>Bring your college ID card.</li>
+                <li>Mobile phones are not allowed.</li>
+                <li>Participants must report 30 minutes early.</li>
+                <li>Use of unauthorized resources is prohibited.</li>
+            </ul>
+
+            <h4>📞 Contact</h4>
+
+            <p>
+                Event Coordinator:
+                <strong>Computer Science Department</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- BIOINFORMATICS WORKSHOP -->
+
+    <div class="info">
+
+        <h3>🧬 Bioinformatics Workshop</h3>
+
+        <p>
+            A practical workshop introducing students to
+            computational biology and bioinformatics tools.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 10 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 9:30 AM - 3:30 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Seminar Hall
+        </p>
+
+        <button onclick="toggleDetails('bioDetails')">
+            View Details
+        </button>
+
+
+        <div id="bioDetails" class="event-details">
+
+            <h4>🧬 Workshop Topics</h4>
+
+            <ul>
+                <li>Introduction to Bioinformatics</li>
+                <li>Biological Databases</li>
+                <li>DNA and Protein Sequence Analysis</li>
+                <li>Sequence Alignment</li>
+                <li>Introduction to Computational Biology</li>
+            </ul>
+
+            <h4>👨‍🎓 Eligibility</h4>
+
+            <p>
+                Students from Biotechnology, Bioinformatics,
+                Computer Science and Life Science departments
+                can participate.
+            </p>
+
+            <h4>📋 Requirements</h4>
+
+            <ul>
+                <li>College ID card</li>
+                <li>Notebook and pen</li>
+                <li>Basic computer knowledge</li>
+            </ul>
+
+            <h4>🎓 Certificate</h4>
+
+            <p>
+                Participants who attend the complete workshop
+                will receive a participation certificate.
+            </p>
+
+            <h4>📞 Contact</h4>
+
+            <p>
+                Department of Bioinformatics
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CULTURAL FEST -->
+
+    <div class="info">
+
+        <h3>🎭 Cultural Fest</h3>
+
+        <p>
+            Annual cultural celebration featuring music,
+            dance, drama and other student performances.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 15 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 10:00 AM - 7:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Main Auditorium
+        </p>
+
+        <button onclick="toggleDetails('culturalDetails')">
+            View Details
+        </button>
+
+
+        <div id="culturalDetails" class="event-details">
+
+            <h4>🎤 Event Activities</h4>
+
+            <ul>
+                <li>Solo Singing</li>
+                <li>Group Dance</li>
+                <li>Drama</li>
+                <li>Fashion Show</li>
+                <li>Photography Competition</li>
+                <li>Music Performance</li>
+            </ul>
+
+            <h4>🏆 Competitions</h4>
+
+            <p>
+                Students can participate individually or as teams
+                depending on the competition category.
+            </p>
+
+            <h4>👨‍🎓 Eligibility</h4>
+
+            <p>
+                All registered college students can participate.
+            </p>
+
+            <h4>📌 Important Information</h4>
+
+            <ul>
+                <li>Participants must register before the event.</li>
+                <li>Bring your college ID.</li>
+                <li>Participants should report one hour early.</li>
+            </ul>
+
+            <h4>📞 Contact</h4>
+
+            <p>
+                Student Cultural Committee
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SPORTS DAY -->
+
+    <div class="info">
+
+        <h3>🏆 Sports Day</h3>
+
+        <p>
+            Annual sports event featuring indoor and outdoor
+            games for students.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 18 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 8:00 AM - 5:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> College Ground
+        </p>
+
+        <button onclick="toggleDetails('sportsDetails')">
+            View Details
+        </button>
+
+
+        <div id="sportsDetails" class="event-details">
+
+            <h4>🏅 Sports Included</h4>
+
+            <ul>
+                <li>Cricket</li>
+                <li>Football</li>
+                <li>Volleyball</li>
+                <li>Badminton</li>
+                <li>Table Tennis</li>
+                <li>Athletics</li>
+            </ul>
+
+            <h4>👨‍🎓 Eligibility</h4>
+
+            <p>
+                All currently enrolled students are eligible
+                to participate.
+            </p>
+
+            <h4>📌 Instructions</h4>
+
+            <ul>
+                <li>Participants must register in advance.</li>
+                <li>Wear appropriate sports clothing.</li>
+                <li>Bring your college ID.</li>
+                <li>Follow the instructions of the sports coordinator.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ROBOTICS WORKSHOP -->
+
+    <div class="info">
+
+        <h3>🤖 Robotics Workshop</h3>
+
+        <p>
+            Hands-on workshop introducing students to robotics,
+            sensors, automation and basic robot programming.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 22 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 10:00 AM - 4:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Innovation Lab
+        </p>
+
+        <button onclick="toggleDetails('roboticsDetails')">
+            View Details
+        </button>
+
+
+        <div id="roboticsDetails" class="event-details">
+
+            <h4>🤖 Workshop Topics</h4>
+
+            <ul>
+                <li>Introduction to Robotics</li>
+                <li>Robot Sensors</li>
+                <li>Microcontrollers</li>
+                <li>Basic Robot Programming</li>
+                <li>Automation</li>
+            </ul>
+
+            <h4>🧰 Workshop Includes</h4>
+
+            <p>
+                Students will get hands-on experience with
+                basic robotics components and development kits.
+            </p>
+
+            <h4>👨‍🎓 Eligibility</h4>
+
+            <p>
+                Open to students interested in robotics,
+                electronics and programming.
+            </p>
+
+            <h4>🎓 Certificate</h4>
+
+            <p>
+                Certificates will be provided to participants
+                who complete the workshop.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ENVIRONMENT DAY -->
+
+    <div class="info">
+
+        <h3>🌱 Environmental Awareness Drive</h3>
+
+        <p>
+            A campus activity focused on environmental
+            awareness, cleanliness and tree plantation.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 25 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 8:00 AM - 12:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> College Campus
+        </p>
+
+        <button onclick="toggleDetails('environmentDetails')">
+            View Details
+        </button>
+
+
+        <div id="environmentDetails" class="event-details">
+
+            <h4>🌱 Activities</h4>
+
+            <ul>
+                <li>Tree Plantation</li>
+                <li>Campus Cleaning</li>
+                <li>Waste Management Awareness</li>
+                <li>Environmental Poster Competition</li>
+                <li>Awareness Rally</li>
+            </ul>
+
+            <h4>👥 Participation</h4>
+
+            <p>
+                All students and staff members are encouraged
+                to participate.
+            </p>
+
+            <h4>📌 What to Bring</h4>
+
+            <p>
+                Students should bring a reusable water bottle
+                and wear comfortable clothing.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- TALENT SHOW -->
+
+    <div class="info">
+
+        <h3>🎤 Student Talent Show</h3>
+
+        <p>
+            An open platform for students to showcase their
+            singing, dancing, acting and creative talents.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 28 September 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 2:00 PM - 6:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Main Auditorium
+        </p>
+
+        <button onclick="toggleDetails('talentDetails')">
+            View Details
+        </button>
+
+
+        <div id="talentDetails" class="event-details">
+
+            <h4>🎭 Categories</h4>
+
+            <ul>
+                <li>Singing</li>
+                <li>Dancing</li>
+                <li>Stand-up Comedy</li>
+                <li>Drama</li>
+                <li>Poetry</li>
+                <li>Instrumental Music</li>
+            </ul>
+
+            <h4>🏆 Selection</h4>
+
+            <p>
+                Participants will be evaluated by a panel
+                of faculty members and invited guests.
+            </p>
+
+            <h4>📌 Registration</h4>
+
+            <p>
+                Students must register with the Student
+                Activity Committee before the event.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- STARTUP MEET -->
+
+    <div class="info">
+
+        <h3>💡 Innovation & Startup Meet</h3>
+
+        <p>
+            An interactive session focused on innovation,
+            entrepreneurship and startup opportunities.
+        </p>
+
+        <p>
+            <strong>📅 Date:</strong> 2 October 2026
+        </p>
+
+        <p>
+            <strong>⏰ Time:</strong> 11:00 AM - 3:00 PM
+        </p>
+
+        <p>
+            <strong>📍 Venue:</strong> Seminar Hall
+        </p>
+
+        <button onclick="toggleDetails('startupDetails')">
+            View Details
+        </button>
+
+
+        <div id="startupDetails" class="event-details">
+
+            <h4>💡 Topics</h4>
+
+            <ul>
+                <li>Starting a Business</li>
+                <li>Idea Development</li>
+                <li>Startup Funding</li>
+                <li>Entrepreneurship</li>
+                <li>Innovation and Technology</li>
+            </ul>
+
+            <h4>👨‍🎓 Who Can Attend?</h4>
+
+            <p>
+                Students interested in entrepreneurship,
+                technology and innovation are welcome.
+            </p>
+
+            <h4>🎤 Guest Speakers</h4>
+
+            <p>
+                Industry professionals and successful
+                entrepreneurs will interact with students.
+            </p>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+<footer>
+    <p>© 2026 CampusHub | College Information Portal</p>
+</footer>
+
+
+<script>
+
+function toggleDetails(id) {
+
+    var details = document.getElementById(id);
+
+    if (details.style.display === "block") {
+
+        details.style.display = "none";
+
+    } else {
+
+        details.style.display = "block";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
